@@ -1,0 +1,22 @@
+.gradle/
+build/
+.kotlin/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Advent of Code ###
+# Puzzle inputs must not be published (AoC rules), session cookie is a secret
+inputs/*.txt
+.aoc-session
