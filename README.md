@@ -1,4 +1,4 @@
-# Advent of Code – Kotlin
+# Advent of Code 2027 – Kotlin
 
 Template repo for solving [Advent of Code](https://adventofcode.com) in Kotlin (JDK 21, Gradle, JUnit 5).
 
