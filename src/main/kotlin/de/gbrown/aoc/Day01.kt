@@ -2,13 +2,24 @@ package de.gbrown.aoc
 
 object Day01 {
 
-    fun part1(input: List<String>): Long {
-        TODO("part 1: ${input.size} lines")
-    }
+    fun part1(input: List<String>): Long =
+        input.sortEntriesByAbundance()
+            .take(3)
+            .productOfKeys()
 
-    fun part2(input: List<String>): Long {
-        TODO("part 2: ${input.size} lines")
-    }
+    fun part2(input: List<String>): Long =
+        input.sortEntriesByAbundance()
+            .takeLast(3)
+            .productOfKeys()
+
+    private fun List<String>.sortEntriesByAbundance(): List<Map.Entry<Int, Int>> = groupBy { it.toInt() }
+        .mapValues { it.value.size }
+        .entries
+        .sortedByDescending { it.value }
+
+    private fun List<Map.Entry<Int, Int>>.productOfKeys(): Long =
+        map { it.key.toLong() }
+            .fold(1L) { acc, i -> acc * i }
 }
 
 fun main() {
