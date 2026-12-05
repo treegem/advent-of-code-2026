@@ -25,7 +25,7 @@ if [[ -s "$input" ]]; then
     echo "exists  $input"
 elif [[ -f .aoc-session ]]; then
     curl -fsS --cookie "session=$(tr -d '[:space:]' < .aoc-session)" \
-        -A "advent-of-code-2027 template (new-day.sh)" \
+        -A "advent-of-code-2026 template (new-day.sh)" \
         "https://adventofcode.com/${year}/day/${day}/input" -o "$input" \
         && echo "fetched $input" \
         || { rm -f "$input"; echo "could not fetch input (puzzle not unlocked yet or session expired)" >&2; }
